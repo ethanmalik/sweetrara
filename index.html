@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Esthers, My Sweetheart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Variabel warna baru */
+        :root {
+            --navy: #000080;       /* Navy blue */
+            --cream: #f5f5dc;      /* Krem */
+            --white: #ffffff;      /* Putih */
+            --light-navy: #1a1a8d; /* Navy blue muda */
+            --accent: #ff6b6b;     /* Aksen coral/merah muda */
+            --text: #000080;       /* Warna teks navy */
+            --paper: #c6c6ff;      /* Warna kertas surat (putih kebiruan) */
+            --transition: all 0.5s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--cream) 0%, var(--white) 50%, var(--cream) 100%);
+            color: var(--text);
+            line-height: 1.8;
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+            padding-bottom: 80px;
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Dekorasi romantis */
+        .heart {
+            position: absolute;
+            font-size: 1.5rem;
+            color: var(--navy);
+            z-index: 1;
+            opacity: 0.7;
+            animation: float 8s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-30px) rotate(20deg); }
+            100% { transform: translateY(0) rotate(0deg); }
+        }
+
+        .star {
+            position: absolute;
+            font-size: 1.2rem;
+            color: var(--navy);
+            z-index: 1;
+            opacity: 0.7;
+            animation: twinkle 3s infinite ease-in-out;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        .bubble {
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: rgba(0, 0, 128, 0.1);
+            border: 1px solid var(--navy);
+            animation: bubble-float 10s infinite ease-in-out;
+        }
+
+        @keyframes bubble-float {
+            0% { transform: translateY(0) scale(0.5); opacity: 0; }
+            10% { opacity: 0.7; }
+            100% { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+        }
+
+        /* Flower animation */
+        .flower {
+            position: absolute;
+            font-size: 1.8rem;
+            color: var(--navy);
+            z-index: 1;
+            opacity: 0.7;
+            animation: fall 15s linear infinite, sway 7s ease-in-out infinite;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-100px) rotate(0deg); }
+            100% { transform: translateY(100vh) rotate(360deg); }
+        }
+
+        @keyframes sway {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(50px); }
+        }
+
+        /* Sparkle animation */
+        .sparkle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: var(--navy);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--navy), 0 0 20px var(--navy);
+            animation: sparkle 2s infinite ease-in-out;
+        }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        /* Header Styles */
+        header {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--navy);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            animation: slideDown 0.8s ease-out;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-100%); }
+            to { transform: translateY(0); }
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            color: var(--navy);
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 0 5%;
+            text-align: center;
+            position: relative;
+            margin-top: 80px;
+        }
+
+        .heart-photo {
+            width: 280px;
+            height: 280px;
+            border: 5px solid var(--navy);
+            border-radius: 50%;
+            margin: 25px auto;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(45deg, var(--cream), var(--white));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 128, 0.2);
+            transition: var(--transition);
+            cursor: pointer;
+            animation: pulse 2s infinite ease-in-out;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 10px 30px rgba(0, 0, 128, 0.2); }
+            50% { transform: scale(1.05); box-shadow: 0 15px 40px rgba(0, 0, 128, 0.3); }
+            100% { transform: scale(1); box-shadow: 0 10px 30px rgba(0, 0, 128, 0.2); }
+        }
+
+        .heart-photo::before {
+            content: "❤";
+            position: absolute;
+            font-size: 10rem;
+            color: rgba(0, 0, 128, 0.1);
+            z-index: 1;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .heart-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: relative;
+            z-index: 2;
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .heart-photo:hover img {
+            transform: scale(1.1);
+        }
+
+        .photo-caption {
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--white);
+            padding: 10px 20px;
+            border-radius: 30px;
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--navy);
+            z-index: 3;
+            border: 2px solid var(--navy);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            font-weight: 600;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(-10px); }
+        }
+
+        .hero-content h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            line-height: 1.3;
+            color: var(--navy);
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-content p {
+            font-size: 1.4rem;
+            margin-bottom: 2rem;
+            color: var(--navy);
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            font-weight: 500;
+        }
+
+        .typed-text {
+            color: var(--accent);
+            font-weight: bold;
+            min-height: 60px;
+            display: inline-block;
+        }
+
+        /* Love Letter Styles */
+        .love-letter {
+            background: url('https://www.transparenttextures.com/patterns/cream-paper.png'), var(--paper);
+            border: 2px solid var(--navy);
+            border-radius: 15px;
+            padding: 3rem;
+            margin: 50px auto;
+            max-width: 800px;
+            box-shadow: 0 15px 40px rgba(0, 0, 128, 0.2);
+            position: relative;
+            color: var(--text);
+            line-height: 1.9;
+            transform: rotate(-0.5deg);
+            transition: var(--transition);
+            animation: floatLetter 6s infinite ease-in-out;
+        }
+
+        @keyframes floatLetter {
+            0% { transform: rotate(-0.5deg) translateY(0); }
+            50% { transform: rotate(0.5deg) translateY(-10px); }
+            100% { transform: rotate(-0.5deg) translateY(0); }
+        }
+
+        .love-letter:hover {
+            transform: rotate(0deg) scale(1.01);
+            box-shadow: 0 20px 50px rgba(0, 0, 128, 0.3);
+            animation: none;
+        }
+
+        .love-letter::before {
+            content: '';
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            right: 15px;
+            bottom: 15px;
+            border: 1px solid rgba(0, 0, 128, 0.1);
+            border-radius: 10px;
+            pointer-events: none;
+        }
+
+        .letter-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px dashed var(--navy);
+            position: relative;
+        }
+
+        .letter-header h2 {
+            font-size: 2.5rem;
+            color: var(--navy);
+            margin-bottom: 0.5rem;
+            font-style: italic;
+        }
+
+        .letter-header h2::after {
+            content: '✿';
+            margin-left: 15px;
+            color: var(--accent);
+        }
+
+        .letter-date {
+            color: var(--navy);
+            font-style: italic;
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+
+        .letter-content {
+            font-size: 1.2rem;
+            line-height: 1.9;
+        }
+
+        .letter-content p {
+            margin-bottom: 1.8rem;
+            text-align: justify;
+            padding: 0 10px;
+        }
+
+        .highlight {
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .letter-signature {
+            text-align: right;
+            margin-top: 3rem;
+            font-style: italic;
+            color: var(--navy);
+            font-size: 1.5rem;
+            padding-right: 30px;
+            opacity: 0.8;
+        }
+
+        .letter-signature span {
+            color: var(--navy);
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+        }
+
+        /* Music Player */
+        .music-player {
+            background: rgba(255, 255, 255, 0.9);
+            border: 2px solid var(--navy);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 50px auto;
+            max-width: 500px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 128, 0.2);
+            position: relative;
+            overflow: hidden;
+            transform: rotate(0.5deg);
+            animation: pulse 3s infinite ease-in-out;
+        }
+
+        .music-player::before {
+            content: '♫';
+            position: absolute;
+            font-size: 8rem;
+            right: -20px;
+            bottom: -20px;
+            color: rgba(0, 0, 128, 0.1);
+            z-index: 1;
+        }
+
+        .music-title {
+            font-size: 1.8rem;
+            color: var(--navy);
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .music-player p {
+            color: var(--navy);
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            opacity: 0.8;
+        }
+
+        .music-controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .music-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--navy);
+            color: white;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .music-btn:hover {
+            background: var(--light-navy);
+            transform: scale(1.1);
+        }
+
+        .volume-control {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .volume-control i {
+            color: var(--navy);
+        }
+
+        .volume-slider {
+            -webkit-appearance: none;
+            width: 100px;
+            height: 5px;
+            background: var(--cream);
+            border-radius: 5px;
+            outline: none;
+        }
+
+        .volume-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: var(--navy);
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            color: var(--navy);
+            font-size: 1.1rem;
+            background: rgba(255, 255, 255, 0.7);
+            border-top: 2px solid var(--navy);
+            position: relative;
+        }
+
+        .hearts {
+            margin: 15px 0;
+        }
+
+        .hearts i {
+            color: var(--accent);
+            margin: 0 5px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-content h2 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-content p {
+                font-size: 1.2rem;
+            }
+            
+            .heart-photo {
+                width: 250px;
+                height: 250px;
+            }
+            
+            .love-letter {
+                padding: 2rem;
+                margin: 30px 15px;
+            }
+            
+            .letter-header h2 {
+                font-size: 2rem;
+            }
+            
+            .letter-content {
+                font-size: 1.1rem;
+            }
+            
+            .music-player {
+                padding: 20px;
+                margin: 30px 15px;
+            }
+            
+            .music-title {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h2 {
+                font-size: 2rem;
+            }
+            
+            .hero-content p {
+                font-size: 1.1rem;
+            }
+            
+            .heart-photo {
+                width: 220px;
+                height: 220px;
+            }
+            
+            .letter-header h2 {
+                font-size: 1.8rem;
+            }
+            
+            .letter-content {
+                font-size: 1rem;
+            }
+            
+            .music-title {
+                font-size: 1.3rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+            opacity: 0;
+        }
+
+        .delayed-1 { animation-delay: 0.3s; }
+        .delayed-2 { animation-delay: 0.6s; }
+        .delayed-3 { animation-delay: 0.9s; }
+        .delayed-4 { animation-delay: 1.2s; }
+        
+        /* Music button in corner */
+        .music-toggle {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--navy);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            z-index: 1000;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+        
+        .music-toggle:hover {
+            background: var(--light-navy);
+            transform: scale(1.1);
+            animation: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Dekorasi romantis dengan warna navy -->
+    <div class="heart" style="top: 10%; left: 5%;">❤</div>
+    <div class="heart" style="top: 20%; right: 10%; animation-delay: 1s;">❤</div>
+    <div class="heart" style="top: 50%; left: 15%; animation-delay: 2s;">❤</div>
+    <div class="heart" style="top: 70%; right: 20%; animation-delay: 3s;">❤</div>
+    <div class="heart" style="top: 25%; left: 25%; animation-delay: 0.5s;">❤</div>
+    <div class="heart" style="top: 35%; right: 25%; animation-delay: 1.5s;">❤</div>
+    <div class="heart" style="top: 65%; left: 35%; animation-delay: 2.5s;">❤</div>
+    <div class="heart" style="top: 75%; right: 35%; animation-delay: 3.5s;">❤</div>
+    
+    <div class="star" style="top: 15%; left: 20%;">✦</div>
+    <div class="star" style="top: 30%; right: 15%; animation-delay: 0.5s;">✦</div>
+    <div class="star" style="top: 60%; left: 25%; animation-delay: 1.5s;">✦</div>
+    <div class="star" style="top: 45%; right: 30%; animation-delay: 0.8s;">✦</div>
+    <div class="star" style="top: 55%; left: 40%; animation-delay: 2s;">✦</div>
+    <div class="star" style="top: 80%; right: 45%; animation-delay: 2.8s;">✦</div>
+    
+    <div class="bubble" style="left: 10%; animation-delay: 0s;"></div>
+    <div class="bubble" style="left: 20%; animation-delay: 2s;"></div>
+    <div class="bubble" style="left: 30%; animation-delay: 4s;"></div>
+    <div class="bubble" style="left: 40%; animation-delay: 6s;"></div>
+    <div class="bubble" style="left: 50%; animation-delay: 8s;"></div>
+    <div class="bubble" style="left: 60%; animation-delay: 10s;"></div>
+    <div class="bubble" style="left: 70%; animation-delay: 12s;"></div>
+    <div class="bubble" style="left: 80%; animation-delay: 14s;"></div>
+    <div class="bubble" style="left: 90%; animation-delay: 16s;"></div>
+    <div class="bubble" style="left: 15%; animation-delay: 1s;"></div>
+    <div class="bubble" style="left: 25%; animation-delay: 3s;"></div>
+    <div class="bubble" style="left: 35%; animation-delay: 5s;"></div>
+    <div class="bubble" style="left: 45%; animation-delay: 7s;"></div>
+    <div class="bubble" style="left: 55%; animation-delay: 9s;"></div>
+    <div class="bubble" style="left: 65%; animation-delay: 11s;"></div>
+    <div class="bubble" style="left: 75%; animation-delay: 13s;"></div>
+    <div class="bubble" style="left: 85%; animation-delay: 15s;"></div>
+    <div class="bubble" style="left: 95%; animation-delay: 17s;"></div>
+
+    <!-- Flower decorations -->
+    <div class="flower" style="left: 5%; animation-delay: 0s;">✿</div>
+    <div class="flower" style="left: 15%; animation-delay: 3s;">✿</div>
+    <div class="flower" style="left: 25%; animation-delay: 6s;">✿</div>
+    <div class="flower" style="left: 35%; animation-delay: 9s;">✿</div>
+    <div class="flower" style="left: 45%; animation-delay: 12s;">✿</div>
+    <div class="flower" style="left: 55%; animation-delay: 2s;">✿</div>
+    <div class="flower" style="left: 65%; animation-delay: 5s;">✿</div>
+    <div class="flower" style="left: 75%; animation-delay: 8s;">✿</div>
+    <div class="flower" style="left: 85%; animation-delay: 11s;">✿</div>
+    <div class="flower" style="left: 95%; animation-delay: 14s;">✿</div>
+
+    <!-- Sparkle decorations -->
+    <div class="sparkle" style="top: 20%; left: 30%; animation-delay: 0s;"></div>
+    <div class="sparkle" style="top: 40%; left: 60%; animation-delay: 0.5s;"></div>
+    <div class="sparkle" style="top: 60%; left: 20%; animation-delay: 1s;"></div>
+    <div class="sparkle" style="top: 80%; left: 70%; animation-delay: 1.5s;"></div>
+    <div class="sparkle" style="top: 30%; left: 80%; animation-delay: 2s;"></div>
+    <div class="sparkle" style="top: 50%; left: 10%; animation-delay: 2.5s;"></div>
+    <div class="sparkle" style="top: 70%; left: 40%; animation-delay: 3s;"></div>
+    <div class="sparkle" style="top: 90%; left: 50%; animation-delay: 3.5s;"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>Rara<span>My dearest</span></h1>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content fade-in">
+            <h2>For Rara <span class="typed-text">The one who brings colour into my life</span></h2>
+            <p>❤ "I love you, Rara" ❤</p>
+            
+            <div class="heart-photo fade-in delayed-1">
+                <img src="https://s14.gifyu.com/images/bTpov.jpg" alt="Eve">
+                <div class="photo-caption">Mine</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Letter -->
+    <div class="container">
+        <div class="love-letter fade-in delayed-2">
+            <div class="letter-header">
+                <h2>My Favorite</h2>
+                <div class="letter-date">30 Agustus 2025</div>
+            </div>
+            
+            <div class="letter-content">
+                <p>Rara, Cantiknya Ethan</p>
+                
+                <p>I love you. So much that I wanna keep you close, every day, every hour, every minute, every second. <span class="highlight">Adanya lo bikin gua selalu ngerasa happy somehow.</span></p>
+                
+                <p>Manisnya lo, lucunya lo, gimana lo cerita keseharian lo setelah kegiatan organisasi, jadi clingy, atau tiba-tiba excited itu bikin hari-hari gua jadi lebih berwarna, sayang.</p>
+                
+                <p>Setiap hari yang gua lewati bareng lo, selalu terasa berbeda. Lebih tenang, lebih hangat, lebih was wes wos hahahah dan entah kenapa dunia jadi terasa lebih menyenangkan kalau lo ada di dekat gua.</p>
+                
+                <p>How you talk, when you laugh, even when you just do nothing, you always have my heart beat faster for you. Kadang gua mikir, gimana bisa seseorang punya pengaruh sebesar itu buat hidup gua?</p> 
+
+                <p>Lo nggak perlu ngelakuin hal besar buat bikin gua jatuh cinta. Suara lo pas lagi cerita, perhatian sederhana, dan cara lo dengerin gua, itu semua udah cukup buat bikin gua ngerasa jadi lelaki paling beruntung.</p> 
+                
+                <p>Terima kasih, Rara. Sudah ngajarin gua apa itu cinta dan bikin hidup gua jauh lebih berwarna. I love you.</p>
+                
+                <div class="letter-signature">
+                    Yours,<br>
+                    <span>Ethan</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Music Player -->
+        <div class="music-player fade-in delayed-3">
+            <div class="music-title">Song that reminds me of you</div>
+            <p>Our special melody</p>
+            <div class="music-controls">
+                <button class="music-btn" id="playBtn"><i class="fas fa-play"></i></button>
+                <button class="music-btn" id="pauseBtn"><i class="fas fa-pause"></i></button>
+                <button class="music-btn" id="stopBtn"><i class="fas fa-stop"></i></button>
+            </div>
+            <div class="volume-control">
+                <i class="fas fa-volume-up"></i>
+                <input type="range" class="volume-slider" id="volumeSlider" min="0" max="1" step="0.1" value="0.7">
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="fade-in delayed-4">
+        <p>I can't stop thinking of you</p>
+        <div class="hearts">
+            <i class="fas fa-heart"></i>
+            <i class="fas fa-heart"></i>
+            <i class="fas fa-heart"></i>
+            <i class="fas fa-heart"></i>
+            <i class="fas fa-heart"></i>
+        </div>
+        <p>Let's meet again? ❤</p>
+    </footer>
+
+    <!-- Music toggle button -->
+    <div class="music-toggle" id="musicToggle">
+        <i class="fas fa-music"></i>
+    </div>
+
+    <!-- Hidden audio element -->
+    <audio id="backgroundMusic" loop>
+        <source src="https://audio.jukehost.co.uk/aDZ3XR1KA0o0Z6MJh0KjbelWkH8nbmZS" type="audio/mpeg">
+    </audio>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Musik akan diputar setelah interaksi pertama pengguna
+            let userInteracted = false;
+            let isMusicPlaying = false;
+            const backgroundMusic = document.getElementById('backgroundMusic');
+            const musicToggle = document.getElementById('musicToggle');
+            const playBtn = document.getElementById('playBtn');
+            const pauseBtn = document.getElementById('pauseBtn');
+            const stopBtn = document.getElementById('stopBtn');
+            const volumeSlider = document.getElementById('volumeSlider');
+            
+            // Set volume awal
+            backgroundMusic.volume = volumeSlider.value;
+            
+            // Fungsi untuk memulai musik
+            function playMusic() {
+                if (!userInteracted) {
+                    backgroundMusic.play()
+                        .then(() => {
+                            console.log('Music started');
+                            isMusicPlaying = true;
+                            musicToggle.innerHTML = '<i class="fas fa-pause"></i>';
+                        })
+                        .catch(error => {
+                            console.log('Autoplay prevented:', error);
+                        });
+                    userInteracted = true;
+                } else if (!isMusicPlaying) {
+                    backgroundMusic.play();
+                    isMusicPlaying = true;
+                    musicToggle.innerHTML = '<i class="fas fa-pause"></i>';
+                }
+            }
+            
+            // Fungsi untuk menghentikan musik
+            function pauseMusic() {
+                backgroundMusic.pause();
+                isMusicPlaying = false;
+                musicToggle.innerHTML = '<i class="fas fa-play"></i>';
+            }
+            
+            // Fungsi untuk menghentikan musik sepenuhnya
+            function stopMusic() {
+                backgroundMusic.pause();
+                backgroundMusic.currentTime = 0;
+                isMusicPlaying = false;
+                musicToggle.innerHTML = '<i class="fas fa-play"></i>';
+            }
+            
+            // Event listener untuk kontrol musik
+            musicToggle.addEventListener('click', function() {
+                if (isMusicPlaying) {
+                    pauseMusic();
+                } else {
+                    playMusic();
+                }
+            });
+            
+            playBtn.addEventListener('click', playMusic);
+            pauseBtn.addEventListener('click', pauseMusic);
+            stopBtn.addEventListener('click', stopMusic);
+            
+            // Kontrol volume
+            volumeSlider.addEventListener('input', function() {
+                backgroundMusic.volume = this.value;
+            });
+            
+            // Event listener untuk interaksi pertama
+            document.body.addEventListener('click', function() {
+                if (!userInteracted) {
+                    playMusic();
+                    userInteracted = true;
+                }
+            });
+            
+            document.body.addEventListener('touchstart', function() {
+                if (!userInteracted) {
+                    playMusic();
+                    userInteracted = true;
+                }
+            });
+            
+            document.body.addEventListener('keydown', function() {
+                if (!userInteracted) {
+                    playMusic();
+                    userInteracted = true;
+                }
+            });
+            
+            // Scroll buttons functionality
+            const scrollUpBtn = document.createElement('div');
+            scrollUpBtn.innerHTML = '<i class="fas fa-arrow-up"></i>';
+            scrollUpBtn.className = 'scroll-btn';
+            scrollUpBtn.id = 'scrollUpBtn';
+            scrollUpBtn.style.cssText = `
+                position: fixed;
+                right: 25px;
+                bottom: 100px;
+                width: 50px;
+                height: 50px;
+                border-radius: 50%;
+                background: var(--accent);
+                color: white;
+                border: 2px solid var(--navy);
+                font-size: 1.5rem;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                cursor: pointer;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+                transition: var(--transition);
+                z-index: 100;
+            `;
+            
+            const scrollDownBtn = document.createElement('div');
+            scrollDownBtn.innerHTML = '<i class="fas fa-arrow-down"></i>';
+            scrollDownBtn.className = 'scroll-btn';
+            scrollDownBtn.id = 'scrollDownBtn';
+            scrollDownBtn.style.cssText = `
+                position: fixed;
+                right: 25px;
+                bottom: 40px;
+                width: 50px;
+                height: 50px;
+                border-radius: 50%;
+                background: var(--navy);
+                color: white;
+                border: 2px solid var(--accent);
+                font-size: 1.5rem;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                cursor: pointer;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+                transition: var(--transition);
+                z-index: 100;
+            `;
+            
+            document.body.appendChild(scrollUpBtn);
+            document.body.appendChild(scrollDownBtn);
+            
+            // Scroll button hover effects
+            scrollUpBtn.addEventListener('mouseenter', function() {
+                this.style.background = 'var(--light-navy)';
+                this.style.transform = 'scale(1.1)';
+            });
+            
+            scrollUpBtn.addEventListener('mouseleave', function() {
+                this.style.background = 'var(--accent)';
+                this.style.transform = 'scale(1)';
+            });
+            
+            scrollDownBtn.addEventListener('mouseenter', function() {
+                this.style.background = 'var(--light-navy)';
+                this.style.transform = 'scale(1.1)';
+            });
+            
+            scrollDownBtn.addEventListener('mouseleave', function() {
+                this.style.background = 'var(--navy)';
+                this.style.transform = 'scale(1)';
+            });
+            
+            // Scroll functionality
+            scrollUpBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            scrollDownBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: document.body.scrollHeight,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // Fade in elements on scroll
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            const fadeInOnScroll = function() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.style.opacity = "1";
+                        element.style.transform = "translateY(0)";
+                    }
+                });
+            };
+            
+            // Initial check
+            fadeInOnScroll();
+            window.addEventListener('scroll', fadeInOnScroll);
+            
+            // Typing effect
+            const typedTextSpan = document.querySelector(".typed-text");
+            const textArray = ["My Precious Elle", "My Sunshine", "My Everything", "My Love", "The one who brings colour into my life"];
+            let textArrayIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+            let typingSpeed = 100;
+            
+            function type() {
+                const currentText = textArray[textArrayIndex];
+                
+                if (isDeleting) {
+                    // Menghapus teks
+                    typedTextSpan.textContent = currentText.substring(0, charIndex - 1);
+                    charIndex--;
+                    typingSpeed = 50;
+                } else {
+                    // Mengetik teks
+                    typedTextSpan.textContent = currentText.substring(0, charIndex + 1);
+                    charIndex++;
+                    typingSpeed = 100;
+                }
+                
+                // Mengubah status jika sudah selesai mengetik atau menghapus
+                if (!isDeleting && charIndex === currentText.length) {
+                    isDeleting = true;
+                    typingSpeed = 1500; // Jeda sebelum mulai menghapus
+                } else if (isDeleting && charIndex === 0) {
+                    isDeleting = false;
+                    textArrayIndex = (textArrayIndex + 1) % textArray.length;
+                    typingSpeed = 500; // Jeda sebelum mulai mengetik lagi
+                }
+                
+                setTimeout(type, typingSpeed);
+            }
+            
+            // Start typing effect when page loads
+            setTimeout(type, 1000);
+            
+            // Parallax effect
+            window.addEventListener('scroll', function() {
+                const scrolled = window.pageYOffset;
+                const parallaxElements = document.querySelectorAll('.heart, .star, .flower');
+                
+                parallaxElements.forEach(function(element) {
+                    const speed = 0.5;
+                    const yPos = -(scrolled * speed);
+                    element.style.transform = `translateY(${yPos}px) ${element.style.transform.includes('rotate') ? 'rotate(20deg)' : ''}`;
+                });
+            });
+            
+            // Add more sparkles dynamically
+            function addSparkles() {
+                const container = document.body;
+                for (let i = 0; i < 15; i++) {
+                    const sparkle = document.createElement('div');
+                    sparkle.className = 'sparkle';
+                    sparkle.style.left = Math.random() * 100 + '%';
+                    sparkle.style.top = Math.random() * 100 + '%';
+                    sparkle.style.animationDelay = Math.random() * 3 + 's';
+                    container.appendChild(sparkle);
+                }
+            }
+            
+            addSparkles();
+        });
+    </script>
+</body>
+</html>
